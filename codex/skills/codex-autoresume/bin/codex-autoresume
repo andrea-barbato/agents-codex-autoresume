@@ -1,0 +1,5 @@
+#!/bin/sh
+# codex-autoresume: the commands of the installed skill (--list, on, off, status, cancel, now, plan).
+# install.sh links this file into ~/.local/bin and python3 next to it to the Python it chose.
+SKILL="${CODEX_HOME:-$HOME/.codex}/skills/codex-autoresume"
+exec "$SKILL/bin/python3" "$SKILL/scripts/autoresume.py" "$@"
